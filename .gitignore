@@ -1,0 +1,44 @@
+# --- Secrets & environment ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_*
+secrets/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node / frontend ---
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# --- Runtime data (never commit) ---
+forge-workspaces/
+forge-run-metadata/
+backups/
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Logs & OS / editor ---
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
